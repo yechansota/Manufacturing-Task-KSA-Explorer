@@ -14,12 +14,12 @@ In many manufacturing plants, vital decisions about staff training, job rotation
 
 This tool is not a production-ready enterprise system. It is a proof of concept — a demonstration of what becomes possible when workforce decisions are grounded in structured data rather than gut feeling. The framework, the methodology, and the analytical approach are what matter here. The idea that cross-training feasibility, hiring criteria, and succession planning can all be derived from the same underlying KSA data, measured consistently across 191 tasks and 6 industries — that is the contribution.
 
-The aging manufacturing workforce in the U.S. "Energy Belt" faces a critical challenge: the annual 6.6% loss of senior talent erases decades of institutional knowledge. Starting from a macro-level risk model in Project 1, which utilized 15 years of federal data (2006–2024) to demonstrate that demographic exits are now a mathematical certainty rather than a traditional HR concern, this series progressed to building objective measurement tools. In Project 2, an 87-dimensional cognitive distance model grounded in Cattell-Horn-Carroll (CHC) Theory mathematically proves the feasibility of cross-training between roles like Machinists and Welders. But strategy is not execution — an HR manager on the plant floor does not transfer "a Machinist." They reassign a person to specific tasks.
+The aging manufacturing workforce in the U.S. "Energy Belt" faces a critical structural challenge: while senior headcount has grown, the senior-worker replacement ratio declined from 4.77 in 2010 to 2.71 in 2024 and senior job-to-job departures more than tripled, eroding decades of institutional knowledge. Starting from a macro-level diagnostic model in Project 1, which analyzed 15 years of federal data (2010–2024) to quantify replacement dynamics and intra-regional talent competition rather than relying on anecdotal HR assumptions, this series progressed to building objective measurement tools. In Project 2, an 87-dimensional cognitive distance model grounded in Cattell-Horn-Carroll (CHC) Theory mathematically evaluates the feasibility of cross-training between roles like Machinists and Welders. But strategy is not execution — an HR manager on the plant floor does not transfer "a Machinist." They reassign a person to specific tasks.
 
 To bridge this gap, Project 3 decomposes 150 occupation codes into 191 specific, measurable tasks (e.g., CNC programming, dimensional inspection), mapping them against a comprehensive data ecosystem including O\*NET 30.0, ESCO v1.2, OSHA safety logs, and DOL RAPIDS. By integrating NLP-driven insights from 1.3M LinkedIn job postings, this tool enables HR professionals to perform side-by-side task comparisons and instant cross-training feasibility analysis, providing a precise roadmap for the specific skills, safety certifications, and interview competencies required to maintain workforce resilience.
 
 The three projects work together as a pipeline:
-- **Project 1 (The Warning):** Identified the crisis — the talent supply chain is collapsing.
+- **Project 1 (The Warning):** Quantified the structural risk — senior replacement ratios are declining (4.77 → 2.71) amid growing intra-regional competition for experienced workers.
 - **Project 2 (The Strategy):** Mapped which occupations are close enough for cross-training, using cognitive science.
 - **Project 3 (The Action):** Made that strategy usable — a tool where you can search tasks, build a shortlist, and get analysis on what it takes to train someone.
 
@@ -175,23 +175,6 @@ The tool has three sections on a single page:
 ## Setup
 
 ```bash
-git clone https://github.com/yechansota/TaskInventory_KSA_Analyzer.git
-cd TaskInventory_KSA_Analyzer
+git clone [https://github.com/yechansota/Manufacturing-Task-KSA-Explorer.git](https://github.com/yechansota/Manufacturing-Task-KSA-Explorer.git)
+cd Manufacturing-Task-KSA-Explorer
 python build.py
-```
-
-- `python build.py` : Build the HTML file.
-- `python build.py stats` : Print task statistics.
-- `python build.py validate` : Check data integrity.
-
----
-
-## Limitations
-
-### 1. Safety Rates Are Reported at the Industry Level
-
-OSHA publishes TRIR/DART rates by industry, not task. To address this, each task carries a **Hazard Level** (LOW to CRITICAL) based on the specific process.
-
-### 2. Standard Badges Are Indicative
-
-The ISO/IATF badges show what *typically* applies. Actual certification requirements depend on specific employers and regulations.
