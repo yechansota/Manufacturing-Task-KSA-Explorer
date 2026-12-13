@@ -14,7 +14,7 @@ In many manufacturing plants, vital decisions about staff training, job rotation
 
 This tool is not a production-ready enterprise system. It is a proof of concept — a demonstration of what becomes possible when workforce decisions are grounded in structured data rather than gut feeling. The framework, the methodology, and the analytical approach are what matter here. The idea that cross-training feasibility, hiring criteria, and succession planning can all be derived from the same underlying KSA data, measured consistently across 191 tasks and 6 industries — that is the contribution.
 
-The aging manufacturing workforce in the U.S. "Energy Belt" faces a critical structural challenge: while senior headcount has grown, the senior-worker replacement ratio declined from 4.77 in 2010 to 2.71 in 2024 and senior job-to-job departures more than tripled, eroding decades of institutional knowledge. Starting from a macro-level diagnostic model in Project 1, which analyzed 15 years of federal data (2010–2024) to quantify replacement dynamics and intra-regional talent competition rather than relying on anecdotal HR assumptions, this series progressed to building objective measurement tools. In Project 2, an 87-dimensional cognitive distance model grounded in Cattell-Horn-Carroll (CHC) Theory mathematically evaluates the feasibility of cross-training between roles like Machinists and Welders. But strategy is not execution — an HR manager on the plant floor does not transfer "a Machinist." They reassign a person to specific tasks.
+The aging manufacturing workforce in the U.S. "Energy Belt" faces a critical structural challenge: while senior headcount has grown, the senior-worker replacement ratio declined from 4.77 in 2010 to 2.71 in 2024 and senior job-to-job departures more than tripled, eroding decades of institutional knowledge. Starting from a macro-level diagnostic model in Project 1, which analyzed 15 years of federal data (2010–2024) to quantify replacement dynamics and intra-regional talent competition rather than relying on anecdotal HR assumptions, this series progressed to building objective measurement tools. In Project 2, an 86-dimensional cognitive distance model grounded in Cattell-Horn-Carroll (CHC) Theory mathematically evaluates the feasibility of cross-training between roles like Machinists and Welders. But strategy is not execution — an HR manager on the plant floor does not transfer "a Machinist." They reassign a person to specific tasks.
 
 To bridge this gap, Project 3 decomposes 150 occupation codes into 191 specific, measurable tasks (e.g., CNC programming, dimensional inspection), mapping them against a comprehensive data ecosystem including O\*NET 30.0, ESCO v1.2, OSHA safety logs, and DOL RAPIDS. By integrating NLP-driven insights from 1.3M LinkedIn job postings, this tool enables HR professionals to perform side-by-side task comparisons and instant cross-training feasibility analysis, providing a precise roadmap for the specific skills, safety certifications, and interview competencies required to maintain workforce resilience.
 
@@ -43,7 +43,7 @@ Every task in the tool is mapped to:
 
 The KSA (Knowledge, Skills, Abilities) scores are the core of this tool. They were not simply copied from a database — they went through a three-step process:
 
-**Step 1 — Federal data as the foundation.** O\*NET 30.0, maintained by the U.S. Department of Labor, provides importance ratings (1–5) for thousands of occupations. This is the most rigorously validated source of occupational skill data available.
+**Step 1 — Federal data as the foundation.** O\*NET 30.0, maintained by the U.S. Department of Labor, provides importance ratings (1–5) for thousands of occupations. It is a widely used, federally maintained source of occupational skill data.
 
 **Step 2 — Adjusted for each industry.** A single occupation code like "Machinists" covers very different work depending on the industry. An automotive CNC machinist (T012) works under IATF 16949 standards, while an aerospace variant (T095) works under AS9100 with tighter tolerances. The base O\*NET scores were adjusted to reflect these real differences.
 
@@ -51,9 +51,9 @@ The KSA (Knowledge, Skills, Abilities) scores are the core of this tool. They we
 
 ---
 
-## Why 36 Dimensions Instead of 87
+## Why 36 Dimensions Instead of 86
 
-Project 2 used 87 dimensions because it needed to calculate the precise *cost* of moving between occupations.
+Project 2 used 86 dimensions because it needed to calculate the precise *cost* of moving between occupations.
 
 Project 3 has a different purpose: helping people *explore and compare* tasks. The 36 dimensions (12 Knowledge + 12 Skills + 12 Abilities) were chosen because each one clearly separates different types of manufacturing work:
 
