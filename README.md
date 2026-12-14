@@ -47,7 +47,7 @@ The KSA (Knowledge, Skills, Abilities) scores are the core of this tool. They we
 
 **Step 2 — Adjusted for each industry.** A single occupation code like "Machinists" covers very different work depending on the industry. An automotive CNC machinist (T012) works under IATF 16949 standards, while an aerospace variant (T095) works under AS9100 with tighter tolerances. The base O\*NET scores were adjusted to reflect these real differences.
 
-**Step 3 — Validated against real job postings.** I analyzed 1.3 million LinkedIn job postings using NLP, extracting 78,000 clean manufacturing posts. Where the job market showed a significant gap — for example, employers asking for more Programming skills than O\*NET suggested — the scores were calibrated upward.
+**Step 3 — Validated against real job postings.** I analyzed 1.3 million LinkedIn job postings from a public Kaggle dataset ([1.3M LinkedIn Jobs & Skills (2024)](https://www.kaggle.com/datasets/asaniczka/1-3m-linkedin-jobs-and-skills-2024); see [Data_Source.md](Data_Source.md)) using NLP, extracting 78,000 clean manufacturing posts. Where the job market showed a significant gap — for example, employers asking for more Programming skills than O\*NET suggested — the scores were calibrated upward.
 
 ---
 
